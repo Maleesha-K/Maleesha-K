@@ -1,7 +1,7 @@
 {
   "username": "Maleesha-K",
-  "as_of": "2026-11-28",
-  "from": "2025-11-29",
+  "as_of": "2026-11-29",
+  "from": "2025-11-30",
   "sources": [
     "https://api.github.com/users/Maleesha-K",
     "https://github.com/users/Maleesha-K/contributions",
@@ -21,27 +21,23 @@
     "Jupyter Notebook": 1
   },
   "language_bytes": {
-    "Python": 1637920,
+    "Python": 1655222,
     "Batchfile": 821,
     "Shell": 27666,
-    "JavaScript": 409467,
+    "JavaScript": 424350,
     "CSS": 139150,
     "HTML": 42617,
     "Dockerfile": 4406,
     "PowerShell": 632,
     "C++": 165228,
-    "TypeScript": 572531,
+    "TypeScript": 572341,
     "Jupyter Notebook": 3091376,
-    "TeX": 385443,
+    "TeX": 277239,
     "BibTeX Style": 90884,
     "Mako": 704,
     "Makefile": 414
   },
   "calendar": {
-    "2025-11-29": {
-      "count": 0,
-      "level": 0
-    },
     "2025-11-30": {
       "count": 0,
       "level": 0
@@ -1291,12 +1287,12 @@
       "level": 4
     },
     "2026-10-08": {
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
     },
     "2026-10-09": {
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
     },
     "2026-10-10": {
       "count": 4,
@@ -1497,6 +1493,10 @@
     "2026-11-28": {
       "count": 0,
       "level": 0
+    },
+    "2026-11-29": {
+      "count": 1,
+      "level": 1
     }
   },
   "commit_timestamps": [
@@ -1535,6 +1535,9 @@
     "2026-10-07T17:39:47.000+05:30",
     "2026-10-01T16:39:50.000+05:30",
     "2026-10-07T19:28:11.000+05:30",
+    "2026-11-29T13:58:53.000+05:30",
+    "2026-10-09T18:09:21.000+05:30",
+    "2026-10-08T10:08:29.000+05:30",
     "2026-04-28T19:03:54.000+05:30",
     "2026-04-28T18:58:01.000+05:30",
     "2026-04-27T13:10:43.000+05:30",
@@ -1580,7 +1583,7 @@
     "2026-10-03T19:58:55.000+05:30",
     "2026-10-03T19:17:20.000+05:30"
   ],
-  "indexed_commit_total": 79,
+  "indexed_commit_total": 82,
   "commit_search_incomplete": false,
   "commit_sample_cap": 1000
 }
