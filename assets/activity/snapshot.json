@@ -1,7 +1,7 @@
 {
   "username": "Maleesha-K",
-  "as_of": "2026-11-29",
-  "from": "2025-11-30",
+  "as_of": "2026-11-30",
+  "from": "2025-12-01",
   "sources": [
     "https://api.github.com/users/Maleesha-K",
     "https://github.com/users/Maleesha-K/contributions",
@@ -21,7 +21,7 @@
     "Jupyter Notebook": 1
   },
   "language_bytes": {
-    "Python": 1655222,
+    "Python": 1672166,
     "Batchfile": 821,
     "Shell": 27666,
     "JavaScript": 424350,
@@ -38,10 +38,6 @@
     "Makefile": 414
   },
   "calendar": {
-    "2025-11-30": {
-      "count": 0,
-      "level": 0
-    },
     "2025-12-01": {
       "count": 0,
       "level": 0
@@ -1497,6 +1493,10 @@
     "2026-11-29": {
       "count": 1,
       "level": 1
+    },
+    "2026-11-30": {
+      "count": 0,
+      "level": 0
     }
   },
   "commit_timestamps": [
